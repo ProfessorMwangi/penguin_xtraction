@@ -16,7 +16,7 @@ fn main() {
             continue;
         };
         let fields: Vec<_> = record.split(",").map(|field| field.trim()).collect();
-        println!("Fields: {:?}",fields);
+        // println!("Fields: {:?}",fields);
 
         // if cfg!(debug_assertions) {
         //     eprintln!("debug: {:?} -> {:?}", record, fields);
