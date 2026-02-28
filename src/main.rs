@@ -7,7 +7,6 @@ fn main() {
     Invalid,data    
     "#;
 
-    // println!("{:?}",penguin_data);
     let records = penguin_data.lines();
 
 
@@ -16,15 +15,10 @@ fn main() {
             continue;
         };
         let fields: Vec<_> = record.split(",").map(|field| field.trim()).collect();
-        // println!("Fields: {:?}",fields);
-
-        // if cfg!(debug_assertions) {
-        //     eprintln!("debug: {:?} -> {:?}", record, fields);
-        // }
 
         let name = fields[0];
         if let Ok(length)= fields[1].parse::<f32>(){
-            println!("{}, {}cm", name,length)
+            eprintln!("{}, {}cm", name,length)
         }
     }
 }
